@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "id": "possession",
+  "version": "1.0.0",
+  "name": "Possession",
+  "description": "Take control of another player's body, inventory and all.",
+  "environment": "*",
+  "entrypoints": {
+    "main": ["com.example.possession.PossessionMod"]
+  },
+  "depends": {
+    "fabricloader": ">=0.18.1",
+    "minecraft": "1.21.11",
+    "java": ">=21",
+    "fabric-api": "*"
+  }
+}
